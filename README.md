@@ -19,4 +19,5 @@ Advanced Connectivity & Processing Power: Powered by the ESP32-S3R8 Xtensa 32-bi
 Comprehensive Features for Wearables: Equipped with a 6-axis IMU (accelerometer and gyroscope) for motion tracking, a PCF85063 RTC chip for real-time clock functionality, and a built-in audio codec, it’s designed for dynamic and responsive wearable applications.
 Management: The board integrates the AXP2101 power management IC, offering ba-T charging, voltage output management, and extended ba-T life.Enhanced User Interface Expandability: Featuring a high-resolution 2.06-inch AMOLED touch display with 16.7 million colors, the board also includes an TF card slot, I2C, UART, and USB interfaces for peripheral connectivity, making it highly customizable for various projects.
 
+<img width="1464" height="600" alt="image" src="https://github.com/user-attachments/assets/eae2f252-826a-4845-b723-2590d28235b5" />
 <img width="1464" height="600" alt="image" src="https://github.com/user-attachments/assets/dd105c40-2627-4bbc-9b41-4ff7ff83508b" />
